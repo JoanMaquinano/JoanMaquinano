@@ -221,3 +221,17 @@ R-based analysis of long-term reef fish monitoring data supporting marine conser
 </td>
   </tr>
 </table>
+
+<img src="./profile-divider.svg" alt="" width="100%"/>
+
+<div align="center">
+
+## 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=JoanMaquinano&label=PROFILE%20VISITORS&color=F28A1A&style=flat-square&labelColor=35110D" alt="Profile visitor count"/>
+
+## 🤝 Let's Connect
+
+<a href="mailto:jmaquinano@alum.up.edu.ph"><img src="https://img.shields.io/badge/LET%27S_CONNECT-FFB21A?style=for-the-badge&logo=gmail&logoColor=35110D&labelColor=35110D" alt="Email Joan Maquinano"/></a>
+
+</div>
