@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Joan Maquinano</title>
+  <desc id="description">Data Engineer focused on data management and governance</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#240A09"/>
+      <stop offset=".48" stop-color="#7D2A16"/>
+      <stop offset="1" stop-color="#FFB21A"/>
+    </linearGradient>
+    <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F28A1A"/>
+      <stop offset="1" stop-color="#FFE08A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#sky)"/>
+  <circle cx="1000" cy="82" r="52" fill="#FFE08A" opacity=".92"/>
+  <path d="M0 235 190 135l145 95 190-128 180 131 170-112 325 145v34H0Z" fill="#511810" opacity=".82"/>
+  <path d="M0 263 180 193l145 57 178-88 205 100 180-78 312 77v39H0Z" fill="#260B0A" opacity=".88"/>
+  <path d="M0 282h1200" stroke="url(#sunset)" stroke-width="4" opacity=".9"/>
+  <text x="600" y="115" fill="#FFF2D6" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="middle">JOAN MAQUINANO</text>
+  <text x="600" y="160" fill="#FFE08A" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="3" text-anchor="middle">DATA ENGINEER  ·  MANAGEMENT &amp; GOVERNANCE</text>
+</svg>
