@@ -1,6 +1,6 @@
 # What I'm Working On Now
 
-Last Updated: 2026-12-31
+Last Updated: 2027-01-01
 
 ## Role
 Data & ESG Analyst at ISS
